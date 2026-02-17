@@ -102,6 +102,7 @@ const CartPage = () => {
             </div>
             <motion.button
               whileTap={{ scale: 0.97 }}
+              onClick={() => navigate("/checkout")}
               className="w-full py-3 mt-2 rounded-lg bg-primary text-primary-foreground font-semibold text-sm"
             >
               Proceed to Checkout
