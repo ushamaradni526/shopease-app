@@ -9,7 +9,7 @@ const ProfilePage = () => {
   const navigate = useNavigate();
 
   const menuItems = [
-    { icon: Package, label: "My Orders", action: () => {} },
+    { icon: Package, label: "My Orders", action: () => navigate("/orders") },
     { icon: Heart, label: "Wishlist", action: () => {} },
     { icon: Settings, label: "Settings", action: () => {} },
   ];
